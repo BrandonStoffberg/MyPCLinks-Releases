@@ -1,0 +1,15 @@
+{
+  "version": "1.4.3",
+  "app": {
+    "url": "https://github.com/BrandonStoffberg/MyPCLinks-Releases/raw/v1.4.3/MyPCLinks.exe",
+    "sha256": "f35f7fdde59198258dcc47c4095658e6588f07e679da83d5c6c78a42a867f6ed"
+  },
+  "host": {
+    "url": "https://github.com/BrandonStoffberg/MyPCLinks-Releases/raw/v1.4.3/MyPCLinks-Host.exe",
+    "sha256": "03f49cc53314c38a3a12f1d9cad8317fa2e776c183342150f3af1230b816fef0"
+  },
+  "supportHost": {
+    "url": "https://github.com/BrandonStoffberg/MyPCLinks-Releases/raw/v1.4.3/MyPCLinks-Support.exe",
+    "sha256": "67bd1c59b718258d244496ac738f3208a19923ee0186173e916f2aaf56ab8753"
+  }
+}
